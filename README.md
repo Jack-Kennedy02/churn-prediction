@@ -37,10 +37,12 @@ Run the model monthly and contact customers with a 30% or higher chance of leavi
 
 ## Data
 
-10,127 credit card customers, from the Credit Card Customers dataset on Kaggle.
+10,127 credit card customers, from the [Credit Card Customers](https://www.kaggle.com/sakshigoyal7/credit-card-customers) dataset on Kaggle.
 
 ## How to run
 
-1. Install the libraries: `pip install pandas scikit-learn notebook`
-2. Put the cleaned data at `data/processed/bank_churn_clean.csv`
-3. Run `03_modeling.ipynb` from top to bottom
+1. Install the libraries: `pip install pandas scikit-learn matplotlib seaborn scipy notebook`
+2. Run the notebooks in order:
+   - `notebooks/01_cleaning_eda.ipynb` checks and cleans the raw data
+   - `notebooks/02_eda.ipynb` explores what separates churned customers
+   - `notebooks/03_modeling.ipynb` builds, compares and tests the models
